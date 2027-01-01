@@ -10,7 +10,7 @@ I have supervised and collaborated with researchers and students at different ca
 
 ## Postdoctoral researchers
 
-- **Dr Jonas Lefèvre** — Postdoctoral researcher on the EPSRC COSHER project, Loughborough University (September 2017–August 2018); primary supervisor.
+- **Dr. Jonas Lefèvre** — Postdoctoral researcher on the EPSRC COSHER project, Loughborough University (September 2017–August 2018); primary supervisor.
 
 ## Current PhD and postgraduate research students
 
